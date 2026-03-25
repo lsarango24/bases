@@ -1,0 +1,33 @@
+<style>
+  nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #010101;
+    padding: 10px;
+    color: white;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+  }
+
+  nav a.Active {
+    color: red;
+    text-decoration: underline;
+  }
+</style>
+
+<nav>
+  <!-- <a href="">Contador</a> 
+  <a href="second">Segundo</a> html normal -->
+
+    <a routerLink="/" 
+        routerLinkActive="Active"
+        [routerLinkActiveOptions]="{exact: true}">Contador</a>
+    <a [routerLink]="['/second']" [routerLinkActive]="'Active'">Segundo</a>
+    <a [routerLink]="['/dragonball']" [routerLinkActive]="'Active'">DragonBall</a>
+    <a [routerLink]="['/dragonballSuper']" [routerLinkActive]="'active'">DragonBallSuper</a>
+
+</nav>
+
